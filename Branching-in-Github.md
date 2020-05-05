@@ -1,0 +1,1 @@
+This page will contain information on how to branch in GitHub along with our current practices
