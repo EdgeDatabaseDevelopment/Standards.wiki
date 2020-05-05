@@ -1,0 +1,1 @@
+This page will contain information on how to create class diagrams and our standards for them within this organization
