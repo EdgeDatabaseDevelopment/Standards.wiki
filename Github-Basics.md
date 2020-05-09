@@ -18,7 +18,7 @@ Well, this is because the local repository allows you to have the full functiona
 
 ## Commands
 
-### _git clone_
+### `git clone`
 
 * Usage in terminal: git clone
 * It's important to note that you only have to
@@ -26,7 +26,7 @@ Well, this is because the local repository allows you to have the full functiona
 * First, it "pulls" the repository from Github and creates a local repository on your machine.
 * Then, it performs a "checkout" which, similar to a library book, checkouts the code from the new repository and puts it in the "working files" area such as a Netbeans Project or Android Studio project folder.
 
-### _git pull_
+### `git pull`
 
 * Usage in terminal: git pull
 * Very similar to git clone, however, this is what you use after using git clone.
@@ -36,7 +36,7 @@ Well, this is because the local repository allows you to have the full functiona
 * Conflicts will cause pull to fail, and since Github doesn’t know which parts of which files to keep, it will ask and you will have to manually go through each file and decide what to keep.
 This will WASTE A LOT OF TIME, which is why communication and proper Github practices are important so no one in the development team will step over one another.
 
-### _git add_
+### `git add`
 
 * Usage in terminal: git add <new file>
 * Alternate usage: git add -a (adds all changes/new files to stage area)
@@ -46,7 +46,7 @@ This will WASTE A LOT OF TIME, which is why communication and proper Github prac
 * If you do git add -a, it will automatically take all of the changes and put them in the “Stage” area
 * Going in the “Stage” area means that it’s set to be added to the local repository when you commit (explained next)
 
-### _git commit_
+### `git commit`
 
 * Usage if you added files to your “Stage” area:
 * Usage in terminal: git commit <new file name>
@@ -65,7 +65,7 @@ This will WASTE A LOT OF TIME, which is why communication and proper Github prac
 * Git commit -a -m “Added user attributes name, email”
 * Git commit -a -m “Added new function to return results of test”
 
-### _git push_
+### `git push`
 
 * Usage in terminal: git push 
 * This will push all changes committed to your local repository with “git commit” to the remote repository
