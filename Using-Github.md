@@ -31,3 +31,10 @@ Well, this is because the local repository allows you to have the full functiona
 **_git pull_**
 
 **Setting up your Work Environment**
+
+Now that we've established the basics, you're probably wondering: 
+_How do I setup my workspace to work with our Github Repositories?_
+
+That's a great question! 
+
+To begin, you'll need the url's of the repositories 
