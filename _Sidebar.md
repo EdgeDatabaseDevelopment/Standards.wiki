@@ -3,6 +3,7 @@
 * [Branching](https://github.com/EdgeDatabaseDevelopment/Standards/wiki/Branching)
 * [Github Actions](https://github.com/EdgeDatabaseDevelopment/Standards/wiki/Github-Actions)
 * [Issues](https://github.com/EdgeDatabaseDevelopment/Standards/wiki/Issues)
+* [Milestons](https://github.com/EdgeDatabaseDevelopment/Standards/wiki/Milestones)
 * [Project Board](https://github.com/EdgeDatabaseDevelopment/Standards/wiki/Project-Boards)
 
 ### Diagrams
