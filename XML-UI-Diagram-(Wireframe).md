@@ -1,1 +1,0 @@
-This page will contain information for how to create an XML/UI diagram for development along with our best practices within the organization
