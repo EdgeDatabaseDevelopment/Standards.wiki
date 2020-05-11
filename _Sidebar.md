@@ -3,7 +3,7 @@
 * [Branching](https://github.com/EdgeDatabaseDevelopment/Standards/wiki/Branching)
 * [Github Actions](https://github.com/EdgeDatabaseDevelopment/Standards/wiki/Github-Actions)
 * [Issues](https://github.com/EdgeDatabaseDevelopment/Standards/wiki/Issues)
-* [Milestons](https://github.com/EdgeDatabaseDevelopment/Standards/wiki/Milestones)
+* [Milestones](https://github.com/EdgeDatabaseDevelopment/Standards/wiki/Milestones)
 * [Project Board](https://github.com/EdgeDatabaseDevelopment/Standards/wiki/Project-Boards)
 
 ### Diagrams
@@ -12,6 +12,8 @@
 ### Meetings
 * [Customer Meetings](https://github.com/EdgeDatabaseDevelopment/Standards/wiki/Customer-Meetings)
 * [Standup Meetings](https://github.com/EdgeDatabaseDevelopment/Standards/wiki/Standup-Meetings)
+
+### Workflow
 
 ### Editing Github Wiki
 * Please update this Wiki with any new information that can help with the efficiency of this project
