@@ -10,3 +10,7 @@
 * [Wireframes](https://github.com/EdgeDatabaseDevelopment/Standards/wiki/Wireframes)
 
 ### Meetings
+
+
+### Editing Github Wiki
+* Please update this Wiki with any new information that can help with the efficiency of this project
