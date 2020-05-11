@@ -11,6 +11,7 @@
 
 ### Meetings
 * [Customer Meetings](https://github.com/EdgeDatabaseDevelopment/Standards/wiki/Customer-Meetings)
+* [Standup Meetings](https://github.com/EdgeDatabaseDevelopment/Standards/wiki/Standup-Meetings)
 
 ### Editing Github Wiki
 * Please update this Wiki with any new information that can help with the efficiency of this project
