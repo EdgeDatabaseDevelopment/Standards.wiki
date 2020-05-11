@@ -1,2 +1,2 @@
 Diagrams:
-* [Diagram](https://github.com/EdgeDatabaseDevelopment/Standards/wiki/Diagrams)
+* [Wireframes](https://github.com/EdgeDatabaseDevelopment/Standards/wiki/Wireframes)
